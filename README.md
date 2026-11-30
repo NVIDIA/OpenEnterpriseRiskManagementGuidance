@@ -39,7 +39,7 @@ The following organizations have contributed to and endorsed the risk taxonomy w
 - Mercor
 - MITRE
 - NetApp
-- NAVER Corporation
+- NAVER Cloud
 - Nous Research
 - Prime Intellect
 - Reflection
