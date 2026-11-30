@@ -38,8 +38,9 @@ The following organizations have contributed to and endorsed the risk taxonomy w
 - Inflection
 - Mercor
 - MITRE
+- NetApp
+- NAVER Corporation
 - Nous Research
-- NVIDIA
 - Prime Intellect
 - Reflection
 - Scale
