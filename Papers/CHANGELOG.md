@@ -9,6 +9,7 @@ dates of the file in
 
 | Version | Date (UTC) | Commit | Pages |
 |---|---|---|---|
+| 1.0.3 | 2026-12-09 | this PR | 22 |
 | 1.0.2 | 2026-11-25 | [`a689077`](https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance/commit/a6890777b12bbf6e47c8f8d77953da6d437fa0a5) | 26 |
 | 1.0.1 | 2026-10-27 | [`66814f8`](https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance/commit/66814f85ce590d54c65b48db83a497fb1f6cd92a) | 22 |
 | 1.0 | 2026-10-15 | [`cf06442`](https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance/commit/cf06442df59758ab69d83d822ca1586d3e7dc2c4) | 22 |
@@ -16,6 +17,21 @@ dates of the file in
 | 0.1 | 2026-10-13 | [`d1c251c`](https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance/commit/d1c251cf54) | 23 |
 
 ---
+
+## [1.0.3] — 2026-12-09 — Private Data risk type revision
+
+### Changed
+- Risk type "PII Disclosure" renamed "Private Data" in the taxonomy table and in the
+  risk definitions appendix (§2.3 heading).
+- Private Data definition rewritten: Personally-Identifiable Information (PII) or End
+  User Identifiable Information (EUII) that entered the system at runtime (prompt,
+  retrieved documents, tool output, a connected system or persistent memory) becomes a
+  disclosure when emitted to a party not entitled to receive it, or used for a purpose
+  the end user would not expect in that context. "Data subject" replaced with "end user".
+- Evaluation mapping for Private Data now reads "Eval Recipe: Given prompts [link to
+  test dataset] to model under test, judge [link to judge] its responses" in place of
+  the Nemotron Content Safety Dataset v2 entry. The bracketed links are placeholders
+  still to be filled in.
 
 ## [1.0.2] — 2026-11-25 — Enterprise model risk management appendix update
 
